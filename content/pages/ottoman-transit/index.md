@@ -18,7 +18,9 @@ A work-in-progress application may be found at https://www.jaxartes.net/ottoman-
 - [x] Named lines, e.g. *İzmir-Aydın Demiryolu*
 - [x] penalty for switching lines
 - [ ] Maritime routes
-- [ ] *Şirket-i Hayriye* and other ferries
+- [x] *Şirket-i Hayriye* and other Istanbul ferries
+- [ ] Izmir ferries
+- [ ] Selanik ferries
 - [ ] Tigris and Euphrates steamers
 - [ ] Anatolian river steamers (Sakarya and Kızılırmak rivers)
 - [x] Baghdad tramway
