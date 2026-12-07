@@ -3,19 +3,11 @@
 &lt;/div&gt;
 
 &lt;p&gt;This will be documenting updates to my &lt;a href="https://www.jaxartes.net/pages/ottoman-travel/" &gt;Ottoman Navigation&lt;/a&gt; project, with an initial focus on better mapping of the Ottoman railway and transit networks.&lt;/p&gt;
-&lt;p&gt;&lt;figure&gt;&lt;img
- class="my-0 rounded-md"
- loading="lazy"
- decoding="async"
- fetchpriority="auto"
- alt="Oriental Railways Company Arch in Selânik"
- width="1080"
- height="1350"
- src="https://www.jaxartes.net/pages/ottoman-transit/selanik_orc_arch_hu_ada37904963c7530.jpg"
- srcset="https://www.jaxartes.net/pages/ottoman-transit/selanik_orc_arch_hu_ada37904963c7530.jpg 800w, https://www.jaxartes.net/pages/ottoman-transit/selanik_orc_arch.jpg 1280w"
- sizes="(min-width: 768px) 50vw, 65vw"
- data-zoom-src="https://www.jaxartes.net/pages/ottoman-transit/selanik_orc_arch.jpg"&gt;&lt;figcaption&gt;Tramway under the Oriental Railways Company Arch: Selânik, 1911&lt;/figcaption&gt;&lt;/figure&gt;
-&lt;/p&gt;</description><media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://www.jaxartes.net/pages/ottoman-transit/featured.jpg"/></item><item><title>Navigation in the Ottoman Era</title><link>https://www.jaxartes.net/pages/ottoman-travel/</link><pubDate>Wed, 01 Apr 2020 00:00:00 +0000</pubDate><guid>https://www.jaxartes.net/pages/ottoman-travel/</guid><description>&lt;div class="lead text-neutral-500 dark:text-neutral-400 !mb-9 text-xl"&gt;
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
+			&lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/H-4veWxtHpA?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="A Geospatial Journey into Ottoman History"&gt;&lt;/iframe&gt;
+		&lt;/div&gt;
+
+&lt;p&gt;A work-in-progress application may be found at &lt;a href="https://geo.jaxartes.net/" target="_blank" rel="noreferrer"&gt;https://geo.jaxartes.net/&lt;/a&gt; while the older application is at &lt;a href="https://www.jaxartes.net/ottoman-routing/" target="_blank" rel="noreferrer"&gt;https://www.jaxartes.net/ottoman-routing/&lt;/a&gt;.&lt;/p&gt;</description><media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://www.jaxartes.net/pages/ottoman-transit/featured.jpg"/></item><item><title>Navigation in the Ottoman Era</title><link>https://www.jaxartes.net/pages/ottoman-travel/</link><pubDate>Wed, 01 Apr 2020 00:00:00 +0000</pubDate><guid>https://www.jaxartes.net/pages/ottoman-travel/</guid><description>&lt;div class="lead text-neutral-500 dark:text-neutral-400 !mb-9 text-xl"&gt;
  A geospatial solution to Ottoman travel times
 &lt;/div&gt;
 
