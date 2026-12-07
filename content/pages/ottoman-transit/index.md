@@ -9,9 +9,9 @@ date: 2025-12-01
 
 This will be documenting updates to my [Ottoman Navigation]({{< relref "ottoman-travel.md" >}}) project, with an initial focus on better mapping of the Ottoman railway and transit networks.
 
-![Oriental Railways Company Arch in Selânik](selanik_orc_arch.jpg "Tramway under the Oriental Railways Company Arch: Selânik, 1911")
+{{< youtube id="H-4veWxtHpA" title="A Geospatial Journey into Ottoman History" >}}
 
-A work-in-progress application may be found at https://www.jaxartes.net/ottoman-routing/ while the older application is at https://www.jaxartes.net/ottoman-route-finder/.
+A work-in-progress application may be found at https://geo.jaxartes.net/ while the older application is at https://www.jaxartes.net/ottoman-routing/.
 
 ### To do
 
@@ -23,11 +23,15 @@ A work-in-progress application may be found at https://www.jaxartes.net/ottoman-
 - [ ] Selanik ferries
 - [ ] Tigris and Euphrates steamers
 - [ ] Anatolian river steamers (Sakarya and Kızılırmak rivers)
+- [ ] Administrative hierarchy
 - [x] Baghdad tramway
 - [x] Beirut tramway
 - [x] Damascus tramway
 - [x] Istanbul tramway
 - [ ] Izmir tramway
+  - [x] Kordon
+  - [x] Karşıyaka
+  - [ ] Göztepe
 - [x] Najaf-Kufa tramway
 - [x] Salonica tramway
 - [x] Tramway Libanais
@@ -77,7 +81,6 @@ Selected list of sources:
 
 ### Missing information
 
-- Aleppo tramway: [one source claims it opened before 1914](https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/130888/Lafi_urban-infrastructure_oa.pdf?sequence=2&isAllowed=y)
 - Baghdad tramway: station names
 - Beirut tramway: station and Turkish line names
 - Damascus tramway: station and line names
