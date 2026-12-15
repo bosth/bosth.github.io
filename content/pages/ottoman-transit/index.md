@@ -11,7 +11,7 @@ This will be documenting updates to my [Ottoman Navigation]({{< relref "ottoman-
 
 {{< youtube id="H-4veWxtHpA" title="A Geospatial Journey into Ottoman History" >}}
 
-A work-in-progress application may be found at https://geo.jaxartes.net/ while the older application is at https://www.jaxartes.net/ottoman-routing/.
+A work-in-progress application may be found at https://geo.jaxartes.net/.
 
 ### To do
 
@@ -20,7 +20,7 @@ A work-in-progress application may be found at https://geo.jaxartes.net/ while t
 - [ ] Maritime routes
 - [x] *Şirket-i Hayriye* and other Istanbul ferries
 - [ ] Izmir ferries
-- [ ] Selanik ferries
+- [x] Selanik ferries
 - [ ] Tigris and Euphrates steamers
 - [ ] Anatolian river steamers (Sakarya and Kızılırmak rivers)
 - [ ] Administrative hierarchy
@@ -29,9 +29,6 @@ A work-in-progress application may be found at https://geo.jaxartes.net/ while t
 - [x] Damascus tramway
 - [x] Istanbul tramway
 - [ ] Izmir tramway
-  - [x] Kordon
-  - [x] Karşıyaka
-  - [ ] Göztepe
 - [x] Najaf-Kufa tramway
 - [x] Salonica tramway
 - [x] Tramway Libanais
