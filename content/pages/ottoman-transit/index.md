@@ -15,44 +15,43 @@ A work-in-progress application may be found at https://geo.jaxartes.net/.
 
 ### To do
 
-- [x] Named lines, e.g. *İzmir-Aydın Demiryolu*
-- [x] penalty for switching lines
-- [ ] Maritime routes
-- [x] *Şirket-i Hayriye* and other Istanbul ferries
-- [ ] Izmir ferries
-- [x] Selanik ferries
-- [ ] Tigris and Euphrates steamers
-- [ ] Anatolian river steamers (Sakarya and Kızılırmak rivers)
 - [ ] Administrative hierarchy
+- [ ] Bosnia, Bulgaria and Serbia railroads
+- [ ] Configuratble switch/transfer times
+- [ ] Hejaz railroad
+- [ ] Maritime routes
+- [ ] Stop/station open dates
+- [ ] Tigris and Euphrates steamers
+- [x] *Şirket-i Hayriye* and other Istanbul ferries
+- [x] Adana-Mersin railway
+- [x] Aleppo railways
+- [x] Baghdad railways
 - [x] Baghdad tramway
 - [x] Beirut tramway
+- [x] Beirut-Damascus-Hauran railroad
+- [x] Bosra railway
+- [x] Bursa-Mudanya railway
+- [x] CFOA railways
+- [x] Clustered transit stops
 - [x] Damascus tramway
 - [x] Istanbul tramway
-- [ ] Izmir tramway
-- [x] Najaf-Kufa tramway
-- [x] Salonica tramway
-- [x] Tramway Libanais
-- [x] Tripoli tramway
-- [x] Jezreel Valley railway
-- [x] Bosra railway
-- [x] Jaffa-Jerusalem railway
-- [x] Beirut-Damascus-Hauran railroad
-- [x] ORC railways
-- [x] JSC railways
-- [x] CFOA railways
+- [x] Izmir ferries
+- [x] Izmir tramway
 - [x] Izmir-Aydın railways
 - [x] Izmir-Kasaba railways
-- [x] Rumeli railways
-- [x] Bursa-Mudanya railway
-- [ ] Hejaz railroad
-- [x] Adana-Mersin railway
-- [x] Baghdad railways
-- [x] Aleppo railways
-- [x] Clustered transit stops
+- [x] JSC railways
+- [x] Jaffa-Jerusalem railway
+- [x] Jezreel Valley railway
 - [x] Line colours
-- [ ] Configuratble switch/transfer times
-- [ ] Stop/station open dates
-- [ ] Bosnia, Bulgaria and Serbia railroads
+- [x] Najaf-Kufa tramway
+- [x] Named lines, e.g. *İzmir-Aydın Demiryolu*
+- [x] ORC railways
+- [x] Rumeli railways
+- [x] Salonica tramway
+- [x] Selanik ferries
+- [x] Tramway Libanais
+- [x] Tripoli tramway
+- [x] penalty for switching lines
 
 ### Sources
 
